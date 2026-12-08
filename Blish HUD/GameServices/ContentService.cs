@@ -131,7 +131,9 @@ namespace Blish_HUD {
                 return;
             }
 
-            if (GameService.GameIntegration.Audio.AudioDevice == null) {
+            return;
+
+            /*if (GameService.GameIntegration.Audio.AudioDevice == null) {
                 // No device is set yet or there isn't one to use
                 return;
             }
@@ -148,7 +150,7 @@ namespace Blish_HUD {
             } catch (Exception ex) {
                 _playRemainingAttempts--;
                 Logger.Warn(ex, "Failed to play sound effect.");
-            }
+            }*/
         }
 
         private static string RefPath => ApplicationSettings.Instance.RefPath ?? REF_FILE;
